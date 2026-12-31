@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1",
+  "app": "pi-shopping-list",
+  "global": "__sveltekit_1xwngc",
+  "start": "_app/immutable/entry/start.UdUlIdXS.js",
+  "appEntry": "_app/immutable/entry/app.D6GP2VCo.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/entry/start.UdUlIdXS.js",
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/chunks/BmMrZ3Q5.js",
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/chunks/B1Izfj-K.js",
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/chunks/D6RC0jRu.js",
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/entry/app.D6GP2VCo.js",
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/chunks/A6AxoI51.js",
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/chunks/D_kPbNRb.js",
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/chunks/B8dyn_2J.js",
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/chunks/yr4-2iVq.js",
+    "https://yissok.github.io/pi-shopping-list-dist/releases/559fe0468170e9234101a0e368feaa483c595903-52939158702-1/_app/immutable/nodes/0.9CJ9PIAi.js"
+  ],
+  "social": {
+    "title": "Pi Shopping List",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
